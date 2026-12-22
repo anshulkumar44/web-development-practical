@@ -1,37 +1,53 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>My Personal Profile</title>
+    <title>Event Registration</title>
 </head>
 <body>
 
-    <!-- My Personal Profile -->
+    <h1>College Event Registration</h1>
 
-    <h1>My Name is Anshul Kumar</h1>
+    <p>Welcome to our Annual College Fest 2026!
+       Register yourself to participate in the event.</p>
 
-    <h2>About Me</h2>
-    <p>
-        Hello! My name is Anshul Kumar.
-        I am a B.Tech 1st year student
-        studying Artificial Intelligence
-        and Machine Learning.
-        I am interested in learning programming
-        and web development.
-    </p>
+    <form>
 
-    <h2>My Educational Qualifications</h2>
+        <label>Participant Name:</label>
+        <input type="text" name="name" required>
+        <br><br>
 
-    <ol>
-        <li>10th Class</li>
-        <li>12th Class</li>
-        <li>B.Tech in AI and ML</li>
-    </ol>
+        <label>Email:</label>
+        <input type="email" name="email" required>
+        <br><br>
 
-    <h2>My Skills</h2>
+        <label>Phone Number:</label>
+        <input type="tel" name="phone" required>
+        <br><br>
 
-    <p><b>HTML</b></p>
-    <p><i>CSS</i></p>
-    <p><u>JavaScript</u></p>
+        <label>Date of Birth:</label>
+        <input type="date" name="dob" required>
+        <br><br>
+
+        <label>Event Category:</label>
+        <select name="event" required>
+            <option value="">Select Event</option>
+            <option value="Dance">Dance</option>
+            <option value="Singing">Singing</option>
+            <option value="Coding">Coding</option>
+            <option value="Sports">Sports</option>
+        </select>
+
+        <br><br>
+
+        <input type="checkbox" required>
+        I accept the terms and conditions.
+
+        <br><br>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+    </form>
 
 </body>
 </html>
