@@ -1,53 +1,160 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Event Registration</title>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Anshul Kumar | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-    <h1>College Event Registration</h1>
+    <!-- Navigation -->
+    <nav class="navbar">
+        <h2 class="logo">AKC</h2>
 
-    <p>Welcome to our Annual College Fest 2026!
-       Register yourself to participate in the event.</p>
+        <div class="nav-links">
+            <a href="#home">Home</a>
+            <a href="#about">About</a>
+            <a href="#skills">Skills</a>
+            <a href="#projects">Projects</a>
+            <a href="#contact">Contact</a>
+        </div>
+    </nav>
 
-    <form>
+    <!-- Hero Section -->
+    <section id="home" class="hero">
 
-        <label>Participant Name:</label>
-        <input type="text" name="name" required>
-        <br><br>
+        
+<div class="social-links">
 
-        <label>Email:</label>
-        <input type="email" name="email" required>
-        <br><br>
+    <a href="https://www.linkedin.com/in/anshul-kumar-2104/"
+       target="_blank">
+        LinkedIn
+    </a>
 
-        <label>Phone Number:</label>
-        <input type="tel" name="phone" required>
-        <br><br>
+    <a href="https://github.com/AnshulKumar2104"
+       target="_blank">
+        GitHub
+    </a>
 
-        <label>Date of Birth:</label>
-        <input type="date" name="dob" required>
-        <br><br>
+    <a href="mailto:anshulkumar2104@gmail.com">
+        Email
+    </a>
 
-        <label>Event Category:</label>
-        <select name="event" required>
-            <option value="">Select Event</option>
-            <option value="Dance">Dance</option>
-            <option value="Singing">Singing</option>
-            <option value="Coding">Coding</option>
-            <option value="Sports">Sports</option>
-        </select>
+</div>
 
-        <br><br>
 
-        <input type="checkbox" required>
-        I accept the terms and conditions.
+        <h1>Hi, I'm Anshul Kumar.</h1>
 
-        <br><br>
+        <h2 class="gradient-text">
+            AI & Machine Learning Student.
+        </h2>
 
-        <button type="submit">Submit</button>
-        <button type="reset">Reset</button>
+        <p>
+            I am a B.Tech student specializing in Artificial
+            Intelligence and Machine Learning. I am passionate
+            about Python, programming, web development and
+            exploring new AI technologies.
+        </p>
 
-    </form>
+        <div class="hero-buttons">
+            <a href="#contact" class="btn">GET IN TOUCH →</a>
+            <a href="#about" class="btn">ABOUT ME →</a>
+        </div>
+
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="about section">
+
+        <h2>About Me.</h2>
+        <p class="subtitle">In Pursuit of Excellence: My Journey</p>
+
+        <div class="about-content">
+
+            <div class="profile">
+                <img src="photo.jpeg" alt="Anshul kumar">
+            </div>
+
+            <div class="about-text">
+                <p>
+                    Hi! I'm <strong>Anshul Kumar</strong>,
+                    a first-year B.Tech student specializing in
+                    <strong>Artificial Intelligence and Machine Learning.</strong>
+                </p>
+
+                <p>
+                    I am passionate about learning programming,
+                    building projects and developing my skills
+                    in the field of technology.
+                </p>
+
+                <p>
+                    My goal is to become a professional
+                    AI/ML Engineer and build useful AI solutions.
+                </p>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <h2>Education.</h2>
+        <p class="subtitle">My Academic Journey</p>
+
+        <div class="info-card">
+            <h3>B.Tech - Artificial Intelligence & Machine Learning</h3>
+            <p>Rungta International Skills University, Bhilai</p>
+            <p>First Year</p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <h2>My Skills.</h2>
+        <p class="subtitle">Technologies I'm Learning</p>
+
+        <div class="skills-container">
+            <div class="skill-card">HTML</div>
+            <div class="skill-card">CSS</div>
+            <div class="skill-card">Python</div>
+            <div class="skill-card">JavaScript</div>
+            <div class="skill-card">NumPy</div>
+            <div class="skill-card">Pandas</div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <h2>My Projects.</h2>
+        <p class="subtitle">Things I've Built</p>
+
+        <div class="info-card">
+            <h3>Customer Purchase Pattern Analyzer</h3>
+            <p>
+                A Python-based project that analyzes customer
+                purchase data and displays spending patterns.
+            </p>
+            <span>Python | Pandas | Matplotlib</span>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <h2>Get In Touch.</h2>
+        <p class="subtitle">Let's Connect and Learn Together</p>
+
+        <div class="info-card">
+            <p>Email: anshul.kumar@gmail.com</p>
+            <p>Location: India</p>
+            <p>GitHub: AnshulKumar2104</p>
+        </div>
+    </section>
+
+    <footer>
+        <p>©️ 2026 Anshul Kumar. All Rights Reserved.</p>
+    </footer>
 
 </body>
 </html>
